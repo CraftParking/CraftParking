@@ -9,32 +9,32 @@
   <img alt="Open source" src="https://img.shields.io/badge/Open%20Source-e16f24?style=for-the-badge">
 </p>
 
-## 👋 About me
+## About me
 
 I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, SCADA and IIoT**, and in my spare time I write software: desktop tools, embedded code and the odd experiment.
 
-- 🏭 Industrial automation: PLCs, SCADA systems, drives, meters and networks
-- 🐍 Python and Qt desktop tools, plus embedded work on ESP32
-- 🧪 Side projects across phones, compilers, terminals and evolutionary code
-- 🔓 Everything below is open source
+- Industrial automation: PLCs, SCADA systems, drives, meters and networks
+- Python and Qt desktop tools, plus embedded work on ESP32
+- Side projects across phones, compilers, terminals and evolutionary code
+- Everything below is open source
 
 <img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-light.svg#gh-light-mode-only" width="100%">
 <img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-dark.svg#gh-dark-mode-only" width="100%">
 
-## 🚀 Projects
+## Projects
 
 <img alt="My projects" src="assets/projects-light.svg#gh-light-mode-only" width="100%">
 <img alt="My projects" src="assets/projects-dark.svg#gh-dark-mode-only" width="100%">
 
-| | Project | What it is |
-|---|---|---|
-| 📡 | **[ModbusLens](https://github.com/CraftParking/ModbusLens)** | Free Modbus TCP & RTU client and server with network discovery, tag monitoring and diagnostics ([website](https://craftparking.github.io/ModbusLens/)) |
-| 📱 | **[ubuntu-touch-sweetin](https://github.com/CraftParking/ubuntu-touch-sweetin)** | Fixes and a one-zip installer for Ubuntu Touch on the Redmi Note 10 Pro |
-| 🔧 | **[IEC2ESP](https://github.com/CraftParking/IEC2ESP)** | Compiler backbone that turns IEC 61131-3 (Structured Text and Ladder) into C for ESP32 |
-| 🧬 | **[codegen-evolution](https://github.com/CraftParking/codegen-evolution)** | A genetic-programming sandbox that evolves small expression trees |
-| 💻 | **[Basic-terminal-emulator](https://github.com/CraftParking/Basic-terminal-emulator)** | A small terminal emulator in Python and PyQt6 with ANSI, 256-colour and RGB support |
+| Project | What it is |
+|---|---|
+| **[ModbusLens](https://github.com/CraftParking/ModbusLens)** | Free Modbus TCP & RTU client and server with network discovery, tag monitoring and diagnostics ([website](https://craftparking.github.io/ModbusLens/)) |
+| **[ubuntu-touch-sweetin](https://github.com/CraftParking/ubuntu-touch-sweetin)** | Fixes and a one-zip installer for Ubuntu Touch on the Redmi Note 10 Pro |
+| **[IEC2ESP](https://github.com/CraftParking/IEC2ESP)** | Compiler backbone that turns IEC 61131-3 (Structured Text and Ladder) into C for ESP32 |
+| **[codegen-evolution](https://github.com/CraftParking/codegen-evolution)** | A genetic-programming sandbox that evolves small expression trees |
+| **[Basic-terminal-emulator](https://github.com/CraftParking/Basic-terminal-emulator)** | A small terminal emulator in Python and PyQt6 with ANSI, 256-colour and RGB support |
 
-## 🧰 Tools I work with
+## Tools I work with
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white">
@@ -49,7 +49,7 @@ I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, 
 <img alt="Languages across my projects" src="assets/langs-light.svg#gh-light-mode-only" width="100%">
 <img alt="Languages across my projects" src="assets/langs-dark.svg#gh-dark-mode-only" width="100%">
 
-## 🤝 Say hello
+## Say hello
 
 Found a bug, have an idea, or just want to talk automation? Open an issue on any of the repositories above.
 
