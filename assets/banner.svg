@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Alvin - Automation Engineer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6e40c9"/><stop offset="0.55" stop-color="#1f6feb"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+<rect width="1000" height="230" rx="16" fill="url(#g)"/>
+<circle cx="120" cy="40" r="3" fill="#ffffff" opacity="0.5"/><circle cx="310" cy="28" r="2" fill="#ffffff" opacity="0.4"/><circle cx="430" cy="60" r="4" fill="#ffffff" opacity="0.35"/><circle cx="880" cy="36" r="3" fill="#ffffff" opacity="0.5"/><circle cx="940" cy="80" r="2" fill="#ffffff" opacity="0.4"/><circle cx="700" cy="34" r="2" fill="#ffffff" opacity="0.5"/><circle cx="60" cy="190" r="3" fill="#ffffff" opacity="0.35"/><circle cx="460" cy="200" r="2" fill="#ffffff" opacity="0.4"/>
+<text x="52" y="108" font-size="60" font-weight="800" fill="#ffffff">Alvin</text>
+<text x="54" y="146" font-size="22" fill="#ffffff" opacity="0.95">Automation Engineer</text>
+<text x="54" y="180" font-size="16" fill="#ffffff" opacity="0.85">PLC  ·  SCADA  ·  IIoT  ·  Kerala, India</text>
+<path d="M520 150 h30 v-34 h60 v34 h40 v-34 h30 v34 h70 v-34 h50 v34 h60 v-34 h40 v34 h60" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" opacity="0.9"/>
+<path d="M520 188 Q535 166 550 188 T580 188 Q655 166 670 188 T700 188 Q775 166 790 188 T820 188 Q895 166 910 188 T940 188" fill="none" stroke="#fde68a" stroke-width="3" stroke-linecap="round" opacity="0.95"/>
+<text x="520" y="86" font-size="13" fill="#ffffff" opacity="0.8" font-family="ui-monospace, Consolas, monospace">build  ·  test  ·  automate</text>
+</svg>

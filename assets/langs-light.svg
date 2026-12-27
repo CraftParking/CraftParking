@@ -1,25 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Languages across my public repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Languages">
 <rect width="1000" height="150" rx="14" fill="#ffffff"/>
 <rect x="1" y="1" width="998" height="148" rx="13" fill="none" stroke="#d0d7de"/>
 <text x="32" y="40" font-size="16" font-weight="700" fill="#1f2328">Languages</text>
-<text x="968" y="40" text-anchor="end" font-size="13" fill="#59636e">public repositories, by code size</text>
-<clipPath id="r"><rect x="32" y="56" width="936" height="12" rx="6"/></clipPath>
-<g clip-path="url(#r)">
-<rect x="32.0" y="56" width="790.8" height="12" fill="#3572A5"/>
-<rect x="822.3" y="56" width="84.1" height="12" fill="#44a51c"/>
-<rect x="905.9" y="56" width="48.2" height="12" fill="#555555"/>
-<rect x="953.6" y="56" width="14.9" height="12" fill="#8b949e"/>
+<text x="968" y="40" text-anchor="end" font-size="13" fill="#59636e">across my projects, by code size</text>
+<clipPath id="r"><rect x="32" y="56" width="936" height="14" rx="7"/></clipPath><g clip-path="url(#r)">
+<rect x="32.0" y="56" width="790.1" height="14" fill="#3572A5"/>
+<rect x="821.6" y="56" width="84.5" height="14" fill="#44a51c"/>
+<rect x="905.6" y="56" width="48.4" height="14" fill="#9aa0a6"/>
+<rect x="953.5" y="56" width="7.5" height="14" fill="#89e051"/>
+<rect x="960.5" y="56" width="6.3" height="14" fill="#f34b7d"/>
+<rect x="966.4" y="56" width="2.1" height="14" fill="#8b949e"/>
 </g>
-<circle cx="38" cy="102" r="6" fill="#3572A5"/>
-<text x="50" y="107" font-size="14" font-weight="600" fill="#1f2328">Python</text>
-<text x="50" y="127" font-size="13" fill="#59636e">84.4%</text>
-<circle cx="272" cy="102" r="6" fill="#44a51c"/>
-<text x="284" y="107" font-size="14" font-weight="600" fill="#1f2328">QML</text>
-<text x="284" y="127" font-size="13" fill="#59636e">8.9%</text>
-<circle cx="506" cy="102" r="6" fill="#555555"/>
-<text x="518" y="107" font-size="14" font-weight="600" fill="#1f2328">C</text>
-<text x="518" y="127" font-size="13" fill="#59636e">5.1%</text>
-<circle cx="740" cy="102" r="6" fill="#8b949e"/>
-<text x="752" y="107" font-size="14" font-weight="600" fill="#1f2328">Other</text>
-<text x="752" y="127" font-size="13" fill="#59636e">1.5%</text>
+<circle cx="38" cy="104" r="6" fill="#3572A5"/>
+<text x="50" y="109" font-size="14" font-weight="600" fill="#1f2328">Python</text>
+<text x="50" y="129" font-size="13" fill="#59636e">84.4%</text>
+<circle cx="194" cy="104" r="6" fill="#44a51c"/>
+<text x="206" y="109" font-size="14" font-weight="600" fill="#1f2328">QML</text>
+<text x="206" y="129" font-size="13" fill="#59636e">9.0%</text>
+<circle cx="350" cy="104" r="6" fill="#9aa0a6"/>
+<text x="362" y="109" font-size="14" font-weight="600" fill="#1f2328">C</text>
+<text x="362" y="129" font-size="13" fill="#59636e">5.1%</text>
+<circle cx="506" cy="104" r="6" fill="#89e051"/>
+<text x="518" y="109" font-size="14" font-weight="600" fill="#1f2328">Shell</text>
+<text x="518" y="129" font-size="13" fill="#59636e">0.8%</text>
+<circle cx="662" cy="104" r="6" fill="#f34b7d"/>
+<text x="674" y="109" font-size="14" font-weight="600" fill="#1f2328">C++</text>
+<text x="674" y="129" font-size="13" fill="#59636e">0.6%</text>
+<circle cx="818" cy="104" r="6" fill="#8b949e"/>
+<text x="830" y="109" font-size="14" font-weight="600" fill="#1f2328">Other</text>
+<text x="830" y="129" font-size="13" fill="#59636e">0.2%</text>
 </svg>

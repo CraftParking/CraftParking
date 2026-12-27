@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Overview">
+<rect width="1000" height="130" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="998" height="128" rx="13" fill="none" stroke="#d0d7de"/>
+<rect x="32" y="24" width="224" height="82" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="32" y="24" width="6" height="82" rx="3" fill="#8250df"/>
+<text x="56" y="66" font-size="34" font-weight="800" fill="#8250df">5</text>
+<text x="56" y="91" font-size="14" fill="#59636e">Projects</text>
+<rect x="270" y="24" width="224" height="82" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="270" y="24" width="6" height="82" rx="3" fill="#0969da"/>
+<text x="294" y="66" font-size="34" font-weight="800" fill="#0969da">83</text>
+<text x="294" y="91" font-size="14" fill="#59636e">Stars earned</text>
+<rect x="507" y="24" width="224" height="82" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="507" y="24" width="6" height="82" rx="3" fill="#1a7f37"/>
+<text x="531" y="66" font-size="34" font-weight="800" fill="#1a7f37">6</text>
+<text x="531" y="91" font-size="14" fill="#59636e">Languages</text>
+<rect x="744" y="24" width="224" height="82" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="744" y="24" width="6" height="82" rx="3" fill="#e16f24"/>
+<text x="768" y="66" font-size="34" font-weight="800" fill="#e16f24">2023</text>
+<text x="768" y="91" font-size="14" fill="#59636e">On GitHub since</text>
+</svg>
