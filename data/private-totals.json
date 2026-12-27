@@ -1,0 +1,29 @@
+{
+ "projects": 39,
+ "stars": 0,
+ "languages": {
+  "Python": 4405233,
+  "C": 243867,
+  "Java": 219825,
+  "Shell": 328948,
+  "Makefile": 5231,
+  "HTML": 94705,
+  "VBScript": 6132,
+  "PowerShell": 453208,
+  "C#": 1017906,
+  "Batchfile": 20557,
+  "C++": 1801349,
+  "IL Assembly": 1019,
+  "JavaScript": 398251,
+  "Go Template": 1193,
+  "Kotlin": 419036,
+  "Lua": 16239,
+  "Swift": 370305,
+  "Objective-C": 66446,
+  "Logos": 18721,
+  "CSS": 39415,
+  "CMake": 30778,
+  "Dockerfile": 1302,
+  "QML": 161841
+ }
+}

@@ -36,7 +36,7 @@ FONT = "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 LANG_COLORS = {
     "Python": "#3572A5", "Rust": "#dea584", "QML": "#44a51c", "C": "#9aa0a6", "C++": "#f34b7d",
     "JavaScript": "#f1e05a", "HTML": "#e34c26", "CSS": "#8e5bd4", "Shell": "#89e051",
-    "Inno Setup": "#264b99", "TypeScript": "#3178c6", "Other": "#8b949e",
+    "Inno Setup": "#264b99", "C#": "#178600", "PowerShell": "#012456", "Kotlin": "#A97BFF", "Swift": "#F05138", "TypeScript": "#3178c6", "Other": "#8b949e",
 }
 
 
@@ -65,8 +65,16 @@ def collect():
     for r in repos:
         for name, size in r["langs"].items():
             langs[name] = langs.get(name, 0) + size
-    return dict(user=user, repos=repos, langs=langs, stars=sum(r["stars"] for r in repos),
-                since=user["created_at"][:4])
+    extra = {}
+    path = os.path.join(os.path.dirname(OUT), "data", "private-totals.json")   # aggregate numbers only, no names
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            extra = json.load(fh)
+    for name, size in extra.get("languages", {}).items():
+        langs[name] = langs.get(name, 0) + size
+    return dict(user=user, repos=repos, langs=langs,
+                stars=sum(r["stars"] for r in repos) + extra.get("stars", 0),
+                total_projects=len(repos) + extra.get("projects", 0), since=user["created_at"][:4])
 
 
 def head(w, h, label):
@@ -108,7 +116,7 @@ def banner():
 def overview(t, d):
     w, h = 1000, 130
     since = d["since"]
-    tiles = [("Projects", str(len(d["repos"]))), ("Stars earned", str(d["stars"])),
+    tiles = [("Projects", str(d["total_projects"])), ("Stars earned", str(d["stars"])),
              ("Languages", str(len([k for k in d["langs"] if k not in ('Inno Setup',)]))),
              ("On GitHub since", since)]
     out = [head(w, h, "Overview")] + frame(w, h, t)
@@ -164,7 +172,7 @@ def langs(t, d):
     w, h = 1000, 150
     out = [head(w, h, "Languages")] + frame(w, h, t)
     out += [f'<text x="32" y="40" font-size="16" font-weight="700" fill="{t["text"]}">Languages</text>',
-            f'<text x="{w - 32}" y="40" text-anchor="end" font-size="13" fill="{t["muted"]}">across my projects, by code size</text>']
+            f'<text x="{w - 32}" y="40" text-anchor="end" font-size="13" fill="{t["muted"]}">across all my projects, by code size</text>']
     bar_x, bar_w, bar_y = 32, w - 64, 56
     out.append(f'<clipPath id="r"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="14" rx="7"/></clipPath><g clip-path="url(#r)">')
     x = bar_x
