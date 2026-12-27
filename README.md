@@ -1,4 +1,4 @@
-<img alt="Alvin - Automation Engineer, PLC, SCADA, IIoT, Kerala India" src="assets/banner.svg" width="100%">
+<img alt="Alvin - Automation Engineer, PLC, SCADA, IIoT, Kerala India" src="assets/banner.e654575e.svg" width="100%">
 
 <h3 align="center">I automate things, then build the tools to understand them.</h3>
 
@@ -18,13 +18,13 @@ I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, 
 - Side projects across phones, compilers, terminals and evolutionary code
 - Everything below is open source
 
-<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-light.svg#gh-light-mode-only" width="100%">
-<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-light.cf9bafe2.svg#gh-light-mode-only" width="100%">
+<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-dark.ccf664f1.svg#gh-dark-mode-only" width="100%">
 
 ## Projects
 
-<img alt="My projects" src="assets/projects-light.svg#gh-light-mode-only" width="100%">
-<img alt="My projects" src="assets/projects-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="My projects" src="assets/projects-light.2ebc37a0.svg#gh-light-mode-only" width="100%">
+<img alt="My projects" src="assets/projects-dark.e4c09fd5.svg#gh-dark-mode-only" width="100%">
 
 | Project | What it is |
 |---|---|
@@ -46,8 +46,8 @@ I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, 
   <img alt="IEC 61131-3" src="https://img.shields.io/badge/IEC%2061131--3-8250df?style=for-the-badge">
 </p>
 
-<img alt="Languages across my projects" src="assets/langs-light.svg#gh-light-mode-only" width="100%">
-<img alt="Languages across my projects" src="assets/langs-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Languages across my projects" src="assets/langs-light.15107466.svg#gh-light-mode-only" width="100%">
+<img alt="Languages across my projects" src="assets/langs-dark.db5dc6d7.svg#gh-dark-mode-only" width="100%">
 
 ## Say hello
 

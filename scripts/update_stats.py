@@ -192,8 +192,29 @@ def langs(t, d):
 
 
 def write(name, text):
-    with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as fh:
+    """Write assets/<stem>.<hash>.svg and point README.md at it.
+
+    GitHub serves README images through a cache keyed by URL, so a changed card
+    under an unchanged file name can stay stale for a long time. A hash in the
+    file name makes every change a new URL."""
+    import glob
+    import hashlib
+    import re
+    stem = name[:-4]
+    digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+    new = f"{stem}.{digest}.svg"
+    for old in glob.glob(os.path.join(OUT, f"{stem}.*.svg")) + glob.glob(os.path.join(OUT, name)):
+        if os.path.basename(old) != new:
+            os.remove(old)
+    with open(os.path.join(OUT, new), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(text + "\n")
+    readme = os.path.join(os.path.dirname(OUT), "README.md")
+    with open(readme, encoding="utf-8", newline="") as fh:
+        body = fh.read()
+    updated = re.sub(rf"assets/{re.escape(stem)}(\.[0-9a-f]{{8}})?\.svg", f"assets/{new}", body)
+    if updated != body:
+        with open(readme, "w", encoding="utf-8", newline="") as fh:
+            fh.write(updated)
 
 
 def main():
