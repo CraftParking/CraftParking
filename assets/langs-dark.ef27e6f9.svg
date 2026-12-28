@@ -4,37 +4,37 @@
 <text x="32" y="40" font-size="16" font-weight="700" fill="#e6edf3">Languages</text>
 <text x="968" y="40" text-anchor="end" font-size="13" fill="#8b949e">across all my projects, by code size</text>
 <clipPath id="r"><rect x="32" y="56" width="936" height="14" rx="7"/></clipPath><g clip-path="url(#r)">
-<rect x="32.0" y="56" width="470.1" height="14" fill="#3572A5"/>
-<rect x="501.6" y="56" width="140.9" height="14" fill="#f34b7d"/>
-<rect x="642.0" y="56" width="79.3" height="14" fill="#178600"/>
-<rect x="720.8" y="56" width="35.6" height="14" fill="#012456"/>
-<rect x="755.9" y="56" width="32.9" height="14" fill="#A97BFF"/>
-<rect x="788.4" y="56" width="31.3" height="14" fill="#f1e05a"/>
-<rect x="819.2" y="56" width="29.2" height="14" fill="#F05138"/>
-<rect x="847.9" y="56" width="120.6" height="14" fill="#8b949e"/>
+<rect x="32.0" y="56" width="487.7" height="14" fill="#3572A5"/>
+<rect x="519.2" y="56" width="135.6" height="14" fill="#f34b7d"/>
+<rect x="654.3" y="56" width="76.3" height="14" fill="#178600"/>
+<rect x="730.1" y="56" width="34.3" height="14" fill="#012456"/>
+<rect x="763.9" y="56" width="31.7" height="14" fill="#A97BFF"/>
+<rect x="795.1" y="56" width="30.2" height="14" fill="#f1e05a"/>
+<rect x="824.8" y="56" width="28.1" height="14" fill="#F05138"/>
+<rect x="852.4" y="56" width="116.1" height="14" fill="#8b949e"/>
 </g>
 <circle cx="38" cy="104" r="6" fill="#3572A5"/>
 <text x="50" y="109" font-size="14" font-weight="600" fill="#e6edf3">Python</text>
-<text x="50" y="129" font-size="13" fill="#8b949e">50.2%</text>
+<text x="50" y="129" font-size="13" fill="#8b949e">52.0%</text>
 <circle cx="155" cy="104" r="6" fill="#f34b7d"/>
 <text x="167" y="109" font-size="14" font-weight="600" fill="#e6edf3">C++</text>
-<text x="167" y="129" font-size="13" fill="#8b949e">15.0%</text>
+<text x="167" y="129" font-size="13" fill="#8b949e">14.4%</text>
 <circle cx="272" cy="104" r="6" fill="#178600"/>
 <text x="284" y="109" font-size="14" font-weight="600" fill="#e6edf3">C#</text>
-<text x="284" y="129" font-size="13" fill="#8b949e">8.4%</text>
+<text x="284" y="129" font-size="13" fill="#8b949e">8.1%</text>
 <circle cx="389" cy="104" r="6" fill="#012456"/>
 <text x="401" y="109" font-size="14" font-weight="600" fill="#e6edf3">PowerShell</text>
-<text x="401" y="129" font-size="13" fill="#8b949e">3.7%</text>
+<text x="401" y="129" font-size="13" fill="#8b949e">3.6%</text>
 <circle cx="506" cy="104" r="6" fill="#A97BFF"/>
 <text x="518" y="109" font-size="14" font-weight="600" fill="#e6edf3">Kotlin</text>
-<text x="518" y="129" font-size="13" fill="#8b949e">3.5%</text>
+<text x="518" y="129" font-size="13" fill="#8b949e">3.3%</text>
 <circle cx="623" cy="104" r="6" fill="#f1e05a"/>
 <text x="635" y="109" font-size="14" font-weight="600" fill="#e6edf3">JavaScript</text>
-<text x="635" y="129" font-size="13" fill="#8b949e">3.3%</text>
+<text x="635" y="129" font-size="13" fill="#8b949e">3.2%</text>
 <circle cx="740" cy="104" r="6" fill="#F05138"/>
 <text x="752" y="109" font-size="14" font-weight="600" fill="#e6edf3">Swift</text>
-<text x="752" y="129" font-size="13" fill="#8b949e">3.1%</text>
+<text x="752" y="129" font-size="13" fill="#8b949e">2.9%</text>
 <circle cx="857" cy="104" r="6" fill="#8b949e"/>
 <text x="869" y="109" font-size="14" font-weight="600" fill="#e6edf3">Other</text>
-<text x="869" y="129" font-size="13" fill="#8b949e">12.8%</text>
+<text x="869" y="129" font-size="13" fill="#8b949e">12.4%</text>
 </svg>

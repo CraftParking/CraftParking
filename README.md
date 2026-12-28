@@ -46,8 +46,8 @@ I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, 
   <img alt="IEC 61131-3" src="https://img.shields.io/badge/IEC%2061131--3-8250df?style=for-the-badge">
 </p>
 
-<img alt="Languages across my projects" src="assets/langs-light.15107466.svg#gh-light-mode-only" width="100%">
-<img alt="Languages across my projects" src="assets/langs-dark.db5dc6d7.svg#gh-dark-mode-only" width="100%">
+<img alt="Languages across my projects" src="assets/langs-light.f92d7298.svg#gh-light-mode-only" width="100%">
+<img alt="Languages across my projects" src="assets/langs-dark.ef27e6f9.svg#gh-dark-mode-only" width="100%">
 
 ## Say hello
 
