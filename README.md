@@ -18,13 +18,13 @@ I'm Alvin, an **automation engineer** from Kerala, India. I work around **PLCs, 
 - Side projects across phones, compilers, terminals and evolutionary code
 - Everything below is open source
 
-<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-light.cf9bafe2.svg#gh-light-mode-only" width="100%">
-<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-dark.ccf664f1.svg#gh-dark-mode-only" width="100%">
+<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-light.84df09de.svg#gh-light-mode-only" width="100%">
+<img alt="Overview: projects, stars, languages, years on GitHub" src="assets/overview-dark.69ddc5f7.svg#gh-dark-mode-only" width="100%">
 
 ## Projects
 
-<img alt="My projects" src="assets/projects-light.2ebc37a0.svg#gh-light-mode-only" width="100%">
-<img alt="My projects" src="assets/projects-dark.e4c09fd5.svg#gh-dark-mode-only" width="100%">
+<img alt="My projects" src="assets/projects-light.a8c56233.svg#gh-light-mode-only" width="100%">
+<img alt="My projects" src="assets/projects-dark.d81aa8b8.svg#gh-dark-mode-only" width="100%">
 
 | Project | What it is |
 |---|---|
